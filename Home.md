@@ -11,3 +11,7 @@ To make your work easier.
 
 | Information type | Description |
 --- | ---
+| Concept | Use it to provide conceptual info |
+| Task | Use it to provide instructional  info |
+| Reference | Use it to provide additional info |
+## Concept 
